@@ -49,11 +49,3 @@ A WPF desktop tool that lets you write, compile, analyze, and invoke Visual Basi
 - .NET 6.0+ or .NET Framework 4.8+
 - Visual Studio with Desktop Development (C++/CLI and WPF support)
 
-## License
-
-MIT
-
----
-
-**Note:**  
-This application is intended as a code education sandbox and a demonstration of Roslyn compiler integration. Exercise caution with input code to avoid untrusted or malicious scripts.
